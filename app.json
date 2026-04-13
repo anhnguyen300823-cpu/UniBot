@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "UniBot",
-    "slug": "UniBot",
+    "name": "app_init",
+    "slug": "app_init",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
